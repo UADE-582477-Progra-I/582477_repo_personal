@@ -1,7 +1,7 @@
 print("Calculadora en Python") 
 # Inicializar variables 
 numero1 = 4 
-numero2 = 6 
+numero2 = 7 # Cambio 6 por 7 
 
 # Sumar los números
 suma = numero1 + numero2 
