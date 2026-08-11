@@ -8,3 +8,15 @@ suma = numero1 + numero2
 
 # Mostrar el resultado 
 print(f"El resultado de la suma es: {suma}") 
+
+# Restar los números
+resta = numero1 - numero2 
+
+# Multiplicar los números
+multiplicar = numero1 * numero2 
+
+# Mostrar el resultado 
+print(f"El resultado de la multiplicacion es: {multiplicar}") 
+
+
+
